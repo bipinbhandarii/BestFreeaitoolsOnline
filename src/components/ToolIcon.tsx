@@ -1,0 +1,56 @@
+import {
+  Minimize2,
+  Layers,
+  Scissors,
+  FileImage,
+  Images,
+  Stamp,
+  PenTool,
+  ImageDown,
+  Sparkles,
+  Crop,
+  RefreshCw,
+  Code2,
+  Braces,
+  AlignLeft,
+  ShieldCheck,
+  QrCode,
+  ScanBarcode,
+  Dices,
+  CalendarDays,
+  Percent,
+  Clock,
+  Receipt,
+  Wrench,
+} from 'lucide-react';
+
+const ICON_MAP = {
+  Minimize2,
+  Layers,
+  Scissors,
+  FileImage,
+  Images,
+  Stamp,
+  PenTool,
+  ImageDown,
+  Sparkles,
+  Crop,
+  RefreshCw,
+  Code2,
+  Braces,
+  AlignLeft,
+  ShieldCheck,
+  QrCode,
+  ScanBarcode,
+  Dices,
+  CalendarDays,
+  Percent,
+  Clock,
+  Receipt,
+  Wrench,
+};
+
+export function ToolIcon({ name, className = 'w-5 h-5' }: { name: string; className?: string }) {
+  const Icon = ICON_MAP[name as keyof typeof ICON_MAP] ?? Wrench;
+  return <Icon className={className} aria-hidden="true" />;
+}

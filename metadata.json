@@ -1,0 +1,6 @@
+{
+  "name": "BestFree AI Tools",
+  "description": "Your all-in-one free online tools platform for PDF editing, image compression, developer utilities, QR and barcode generation, calculators, and invoices — processed privately in your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
