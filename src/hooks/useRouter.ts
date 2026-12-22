@@ -2,7 +2,7 @@ import { useState, useEffect, useCallback } from 'react';
 
 function normalizePath(pathname: string): string {
   if (!pathname || pathname === '/') return '/';
-  const clean = pathname.split('?')[0].split('#')[0].replace(/\/+$/, '');
+const clean = pathname.split('?')[0].split('#')[0].replace(/\/BestFreeaitoolsOnline/i, '');
   return clean || '/';
 }
 
